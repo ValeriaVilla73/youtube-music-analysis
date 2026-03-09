@@ -43,3 +43,9 @@ python analyze.py
 ```
 
 The three chart images will be saved in the same directory.
+
+
+## Screenshots
+![Top Artists](top_artists.png)
+![Time of Day](time_of_day.png)
+![Music Over Time](music_over_time.png)
